@@ -1,0 +1,14 @@
+# JUST AN EXAMPLE CONFIGURATION
+# -----------------------------
+# Adjust the root path to match your deployment location
+# And don't forget to include certificate generation etc.
+
+lila-plattform.tv, lila-plattform.de {
+  root /var/www/
+
+  redir 301 {
+    if {path} not_starts_with /assets
+    if {path} not /
+    / https://twitch.tv{uri}
+  }
+}

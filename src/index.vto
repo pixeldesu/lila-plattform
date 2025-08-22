@@ -1,0 +1,86 @@
+---
+layout: layouts/main.vto
+---
+
+<h1 class="text-6xl font-bold !my-10">Was genau ist die lila Plattform? <span class="text-purple-500">Twitch!</span></h1>
+
+<p class="text-xl mb-6">
+  Um Spam-Accounts, Bots und anderen Unsinn zu vermeiden nennen einige deutsche Twitch-Streamer die Website "lila Plattform", lassen dabei aber auch gerne
+  die Twitch-Links aus ihren Posts weg (denn auch die Twitch-URLs sind ein Ziel der Bots).
+</p>
+<p class="text-lg mb-6">
+  Wie wäre es also, wenn man auch Links zur lila Plattform machen kann? Genau das ist hier möglich!
+</p>
+<p>
+  Anstatt der üblichen Links zu Twitch-Seiten (beispielsweise <code>https://twitch.tv/pixeldesu</code>) könnt ihr einfach 
+  <code>twitch.tv</code> mit <code>lila-plattform.tv</code> oder <code>lila-plattform.de</code> austauschen, und der Link 
+  leitet automatisch auf den gleichen Twitch-Link weiter!
+</p>
+
+<div class="flex flex-col md:flex-row md:items-center md:justify-between rounded-xl p-4 border border-gray-200 dark:border-gray-600 bg-gray-50 dark:bg-gray-700/50 gap-6">
+<!-- Before -->
+<div class="flex-1 text-center md:text-left">
+<span class="block text-xs font-medium uppercase tracking-wide text-gray-500 dark:text-gray-100">Davor</span>
+<span class="mt-1 block font-mono text-sm text-gray-700 dark:text-gray-300 break-all">
+https://lila-plattform.tv/pixeldesu
+</span>
+</div>
+
+
+<!-- Arrow -->
+<div class="flex justify-center md:mx-4 text-gray-400">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8 rotate-90 md:rotate-0">
+<path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+</svg>
+</div>
+
+
+<!-- After -->
+<div class="flex-1 text-center md:text-right">
+<span class="block text-xs font-medium uppercase tracking-wide text-purple-500 dark:text-purple-100">Danach</span>
+<span class="mt-1 block font-mono text-sm text-purple-700 dark:text-purple-200 font-medium break-all">
+https://twitch.tv/pixeldesu
+</span>
+</div>
+</div>
+
+<hr/>
+
+<h2 class="text-3xl font-bold">Fragen und Antworten</h2>
+
+<h3>Warum gibt es diese Seite?</h3>
+
+<p>
+  Warum nicht? Wenn man schon Websiten bauen kann, warum dann nicht so eine?
+</p>
+
+<h3>Wie funktioniert das?</h3>
+
+<p>
+  Die Website leitet alle Anfragen an <code>lila-plattform.tv</code> oder <code>lila-plattform.de</code> auf die entsprechende Twitch-Seite weiter.
+  Das funktioniert, weil die Website eine einfache Weiterleitung für alle Anfragen an die Domain eingerichtet hat.
+</p>
+
+<h3>Hier werden doch bestimmt Daten gesammelt, oder?</h3>
+
+<p>
+  Nein, die Website sammelt keine Daten. Es gibt keine Cookies, keine Tracking-Tools und keine Werbung.
+  Die Weiterleitung erfolgt einfach direkt und ohne Umwege.
+</p>
+
+<h3>Wer macht denn so einen Quatsch?</h3>
+
+<p>
+  pixeldesu ist mein Name, ihr könnt mehr über mich auf <a href="https://pixelde.su" target="_blank">meiner Website</a> erfahren. Ich streame auch auf <a href="https://twitch.tv/pixeldesu" target="_blank">Twitch</a> <i>#Eigenwerbung</i>
+</p>
+
+<hr class="mb-3"/>
+
+<div class="text-center text-sm italic text-gray-500">
+<p>
+  Diese Seite ist ein Spaßprojekt und soll nicht ernst genommen werden. Sie ist nicht mit Twitch, Amazon oder anderen offiziellen Plattformen verbunden.
+</p>
+<p>
+  Den Quellcode dieser Seite findet ihr auf <a href="https://github.com/pixeldesu/lila-plattform" target="_blank">GitHub</a>.
+</p>
+</div>

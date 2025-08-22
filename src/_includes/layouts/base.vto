@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html class="size-full" lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/style.css">
+
+    <meta property="og:type" content="website">
+    <title>Lila Plattform</title>
+    <meta property="og:title" content="Lila Plattform">
+    <meta name="twitter:title" content="Lila Plattform">
+    {{ if description }}
+      <meta
+        name="description"
+        content='{{ description |> replace("\n", " ") |> trim }}'
+      >
+      <meta
+        property="og:description"
+        content='{{ description |> replace("\n", " ") |> trim }}'
+      >
+      <meta
+        name="twitter:description"
+        content='{{ description |> replace("\n", " ") |> trim }}'
+      >
+    {{ else }}
+      <meta
+        name="description"
+        content="Was ist die lila Plattform?"
+      >
+      <meta
+        property="og:description"
+        content="Was ist die lila Plattform?"
+      >
+      <meta
+        name="twitter:description"
+        content="Was ist die lila Plattform?"
+      >
+    {{ /if }}
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@pixeldesu">
+    <link rel="me" href="https://desu.social/@pixel">
+    <meta property="fediverse:creator" content="@pixel@desu.social">
+  </head>
+  <body class="bg-purple-50 dark:bg-gray-900">
+    {{ main }}
+  </body>
+</html>
